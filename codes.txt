@@ -8,6 +8,6 @@
     "KPOPPED":      { "genpacks": 3, "coins": 500,            "expires": "2026-12-09T23:59" },
   "PHOTOCARDS":   { "genpacks": 2,                          "expires": "2026-12-09T23:59" },
   "FIRSTSNOW":    { "snowflakes": 150,                      "expires": "2026-12-09T23:59" },
-  "BINDER":       { "coins": 1000,                          "expires": "2026-12-09T23:59" }
+  "BINDER":       { "coins": 1000,                          "expires": "2026-12-09T23:59" },
   "JOINEDTHEFAM": { "genpacks": 3 }
 }
